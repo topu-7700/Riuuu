@@ -1,2 +1,0 @@
-Pillow>=10.0.0
-# System dependency required on PATH: ffmpeg (with libx264 encoder)
