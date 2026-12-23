@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riuuu — Animated ASCII Art</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage">
+    <header class="header">
+      <span class="badge"><span class="dot"></span>ASCII // 316×112</span>
+      <h1>Riuuu</h1>
+      <p class="subtitle">Black &amp; White Animated ASCII Portrait</p>
+    </header>
+
+    <section class="player-card">
+      <div class="video-wrap">
+        <video
+          id="asciiVideo"
+          src="assets/riuu_ascii_animation.mp4"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+        ></video>
+        <button id="centerPlay" class="center-play hidden" aria-label="Play video">
+          <span class="play-icon">&#9654;</span>
+        </button>
+      </div>
+
+      <div class="controls">
+        <button id="playBtn" class="ctrl-btn" type="button">Pause</button>
+        <div class="progress-wrap" id="progressWrap" role="slider" aria-label="Video progress" tabindex="0">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <span id="timeLabel" class="time-label">0:00 / 0:23</span>
+        <button id="muteBtn" class="ctrl-btn" type="button">Sound: Off</button>
+        <button id="fsBtn" class="ctrl-btn" type="button">Fullscreen</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>1920×1080 · 30 FPS · Monochrome ASCII</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
